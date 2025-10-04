@@ -1,0 +1,29 @@
+Metadata-Version: 2.4
+Name: image_processing_package
+Version: 0.1.0
+Summary: Um pacote para processar e comparar imagens
+Home-page: https://github.com/seuusuario/image_processing_package
+Author: Paulo Vitor
+Author-email: paulovvitordeocosta@gmail.com
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: MIT License
+Description-Content-Type: text/markdown
+Requires-Dist: numpy
+Requires-Dist: scikit-image
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: home-page
+Dynamic: requires-dist
+Dynamic: summary
+
+# Image Processing Package
+Um pacote simples para processar imagens, incluindo comparaÃ§Ã£o e equalizaÃ§Ã£o de histogramas.
+
+## InstalaÃ§Ã£o
+pip install image_processing_package
+
+## Uso
+from image_processing_package.image_utils import find_difference, transfer_histogram
